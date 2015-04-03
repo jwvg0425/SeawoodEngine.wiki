@@ -1,6 +1,6 @@
 Seawood engine 클래스 및 함수들 문서
 
-##Class
+[[Class]]
 
 [[Application]]  
 [[BasicEffect]]  
@@ -19,7 +19,7 @@ Seawood engine 클래스 및 함수들 문서
 [[SimpleColorEffect]]  
 [[SimpleLightEffect]]  
 
-##Struct
+[[Struct]]
 
 [[DirectionalLight]]  
 [[Event]]  
@@ -33,7 +33,7 @@ Seawood engine 클래스 및 함수들 문서
 [[Size]]  
 [[SpotLight]]  
 
-##Function
+[[utility]]
 
 [[clamp]]  
 [[CREATE_FUNC]]  
@@ -42,6 +42,6 @@ Seawood engine 클래스 및 함수들 문서
 [[SAFE_DELETE]]  
 [[SAFE_RELEASE]]  
 
-##Tutorial
+[[Tutorial]]
 
 [[Start]]  
