@@ -4,7 +4,7 @@
 ## 원형
 
 ```C++
-TCHAR* getTitle();
+TCHAR* getTitle() const;
 ```
 
 ## 리턴값
