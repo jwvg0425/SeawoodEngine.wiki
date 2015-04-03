@@ -3,7 +3,7 @@
 ##원형
 
 ```C++
-HINSTANCE getInstanceHandle();
+HINSTANCE getInstanceHandle() const;
 ```
 
 ##리턴값
