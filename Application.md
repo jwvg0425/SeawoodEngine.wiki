@@ -14,4 +14,6 @@
 [[Application::getAspectRatio]]  
 [[Application::getTitle]]  
 [[Application::setTitle]]  
+
+### 가상 함수
 [[Application::onCreate]]  
