@@ -1,7 +1,9 @@
 
 ## 원형
 
-```static Application* getInstance()```
+```C++
+static Application* getInstance()
+```
 
 ## 리턴값
 
