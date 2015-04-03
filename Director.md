@@ -26,7 +26,7 @@ using EventNodes = std::map<EventType, Nodes>;
 [[Director::getMouse]]  
 [[Director::registerEvent]]  
 [[Director::clearEvent]]  
-[[Director::autoRelease]]  
+[[Director::autorelease]]  
 [[Director::WndProc]]  
 
 ##매크로
