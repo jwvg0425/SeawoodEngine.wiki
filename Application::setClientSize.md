@@ -7,7 +7,7 @@
 void	setClientSize(const Size& size);
 ```
 
-## 인자목록
+## 인자 목록
 
 #### const Size& size
 
