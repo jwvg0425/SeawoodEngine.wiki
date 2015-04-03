@@ -4,7 +4,7 @@
 ## 원형
 
 ```C++
-HWND getWindowHandle();
+HWND getWindowHandle() const;
 ```
 
 ## 리턴값
