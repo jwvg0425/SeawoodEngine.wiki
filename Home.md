@@ -3,45 +3,44 @@ Seawood engine 클래스 및 함수들 문서
 ##Class
 
 [[Application]]  
-[[Director]]  
-[[KeyManager]]  
-[[Scene]]  
-[[Ref]]  
+[[BasicEffect]]  
 [[Blend]]  
+[[Camera]]  
 [[DepthStencil]]  
+[[Director]]  
 [[Effect]]  
 [[Effects]]  
-[[BasicEffect]]  
+[[InputLayout]]  
+[[KeyManager]]  
+[[Rasterizer]]  
+[[Ref]]  
+[[Renderer]]  
+[[Scene]]  
 [[SimpleColorEffect]]  
 [[SimpleLightEffect]]  
-[[InputLayout]]  
-[[Rasterizer]]  
-[[Camera]]  
-[[Renderer]]  
-
 
 ##Struct
 
+[[DirectionalLight]]  
 [[Event]]  
 [[MouseEvent]]  
-[[DirectionalLight]]  
 [[PointLight]]  
-[[SpotLight]]  
 [[Point2]]  
-[[Size]]  
-[[Rect]]  
+[[PosBasic]]  
 [[PosColor]]  
 [[PosNormal]]  
-[[PosBasic]]  
+[[Rect]]  
+[[Size]]  
+[[SpotLight]]  
 
 ##Function
 
+[[clamp]]  
+[[CREATE_FUNC]]  
+[[inverseTranspose]]  
+[[LOG]]  
 [[SAFE_DELETE]]  
 [[SAFE_RELEASE]]  
-[[CREATE_FUNC]]  
-[[LOG]]  
-[[inverseTranspose]]  
-[[clamp]]  
 
 ##Tutorial
 
