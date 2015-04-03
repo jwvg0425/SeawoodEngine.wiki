@@ -1,0 +1,6 @@
+[[clamp]]  
+[[CREATE_FUNC]]  
+[[inverseTranspose]]  
+[[LOG]]  
+[[SAFE_DELETE]]  
+[[SAFE_RELEASE]]  
